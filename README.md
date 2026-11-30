@@ -4,4 +4,4 @@
 
 # Funniest Robot Vacuum Dating Bio
 
-I come home every night, never judge your mess, and my love language is suction.
+I come home every night, never judge your mess — my love language is suction.
